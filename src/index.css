@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Neutral Colors - Crisp White & Slate */
+    --background: 0 0% 100%; /* Pure White */
+    --foreground: 222 47% 11%; /* Dark Slate Grey */
+
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+
+    /* Brand Colors: Modern Saffron, Bright Blue, Emerald Green */
+    --primary: 28 90% 55%; /* Vibrant Saffron Orange */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 221 83% 53%; /* Modern Bright Blue (Replaces Navy) */
+    --secondary-foreground: 0 0% 100%;
+
+    --accent: 142 71% 45%; /* Vibrant Emerald Green */
+    --accent-foreground: 0 0% 100%;
+
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 16% 47%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 28 90% 55%; /* Saffron */
+
+    --radius: 0.75rem;
+
+    /* Custom Solar Colors */
+    --solar-green: 142 71% 45%; /* Emerald Green */
+    --solar-green-foreground: 0 0% 100%;
+    --solar-teal: 160 84% 39%; /* Bright Teal */
+
+    /* Gradients & Sections */
+    --hero-gradient: linear-gradient(135deg, hsl(210 40% 98%) 0%, hsl(221 83% 95%) 50%, hsl(28 90% 95%) 100%);
+    --cta-gradient: linear-gradient(135deg, hsl(28 90% 55%) 0%, hsl(28 96% 45%) 100%);
+    --green-gradient: linear-gradient(135deg, hsl(142 71% 45%) 0%, hsl(160 84% 39%) 100%);
+    --dark-section: 222 47% 11%; /* Distinctive Dark Slate Section */
+
+    --font-heading: 'Plus Jakarta Sans', sans-serif;
+    --font-body: 'DM Sans', sans-serif;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 222 47% 11%;
+    --sidebar-primary: 221 83% 53%; /* Bright Blue */
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 210 40% 96%;
+    --sidebar-accent-foreground: 222 47% 11%;
+    --sidebar-border: 214 32% 91%;
+    --sidebar-ring: 28 90% 55%; /* Saffron */
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+}
+
+@layer utilities {
+  .text-gradient-primary {
+    @apply bg-clip-text text-transparent;
+    background-image: var(--cta-gradient);
+  }
+
+  .text-gradient-green {
+    @apply bg-clip-text text-transparent;
+    background-image: var(--green-gradient);
+  }
+
+  .bg-hero-gradient {
+    background: var(--hero-gradient);
+  }
+
+  .bg-cta-gradient {
+    background: var(--cta-gradient);
+  }
+
+  .bg-green-gradient {
+    background: var(--green-gradient);
+  }
+
+  .bg-dark-section {
+    background-color: hsl(var(--dark-section));
+  }
+}
